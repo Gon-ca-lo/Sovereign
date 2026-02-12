@@ -1,0 +1,102 @@
+:root {
+  --logo-gold1: #f2d98a;
+  --logo-gold2:   #d6b45f;
+  --logo-gold3:  #a07c2a;
+  --logo-gold4:  #6f5320;
+  --logo-gold5: linear-gradient(135deg, #f2d98a 0%, #e3c874 25%, #cfa64f 50%, #a07c2a 75%, #6f5320 100%); /* background: var(--) */
+  --logo-gold6: linear-gradient(135deg, #f2d98a 0%, #e3c874 22%, #cfa64f 50%, #a07c2a 78%, #6f5320 100%),
+                radial-gradient(circle at top left, rgba(255,255,255,0.15), transparent 60%); /* bg: var + bg-blend-mode: overlay */
+  --logo-bg1: #141210;
+  --logo-bg2: radial-gradient(circle at top, #1c1916 0%, #141210 45%, #0e0d0b 100%); /* bg: var */
+  --logo-bg3: radial-gradient(circle at top, #26231f 0%, #1b1916 50%, #12100e 100%); /* bg: var */
+  --logo-bg4: radial-gradient(circle at top, #151311 0%, #0f0e0c 50%, #090807 100%); /* bg: var */
+  --logo-txt: linear-gradient(135deg, #f2d98a, #cfa64f, #6f5320); /* + -webkit-bg-clip: txt; -webkit-txt-fill-col: transparent */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: system-ui, -apple-system, BlinkMacOS, "Segoe UI", Roboto, sans-serif;
+  background: #0a1621;
+  color: #e0e1dd;
+  min-height: 100vh;
+  padding: 16px;
+  line-height: 1.5;
+  overflow: hidden;
+}
+
+/* === MAP === */
+#map {
+  top: 0;
+  height: calc(100vh - 5px - 60px - 40px - 5px); /* 5px header margin-bottom; 60px header; 40px footer; 5px footer margin-top */
+  border: 1px solid #415a77;
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  background: #0d1b2a;
+  overflow: hidden;
+  position: relative;
+}
+#map-night, #map-clouds, #map-nations {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+}
+#map-nations {
+  stroke: black;
+  stroke-width: 0.1px;
+  stroke-opacity: 1;
+  fill: grey;
+  z-index: 1;
+}
+
+.nation {
+  cursor: pointer; /* replace by a cool one (custom - hovering nation flag -> incorporate into nation modal) */
+  stroke: black;
+  fill: grey;
+  z-index: 2;
+  opacity: 0.85;
+  filter: saturate(1.15);
+}
+.nation:hover {
+  stroke-width: 0.5px;
+  filter: brightness(0.7);
+  opacity: 1;
+}
+
+.nation-flag {
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0.7;
+  z-index: 1;
+  border: 2px solid red;
+  /* border: 1px solid rgba(255,255,255,0.35); */
+  border-radius: 50%;
+  /* reference size */
+  --base-diameter: 10px;
+  height: calc(var(--base-diameter) * var(--area-scale));
+  width:  calc(var(--base-diameter) * var(--area-scale));
+  box-shadow: 0 1.5px 8px rgba(0,0,0,0.4);
+  transform-origin: center center;
+  will-change: transform, left, top;
+  filter: saturate(1.15);
+  transition: opacity 0.2s ease, transform 0.25s ease;
+}
+.nation-flag-img {
+  display: block;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+path:hover ~ .nation-flag,
+.nation-flag:hover {
+  opacity: 1;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.55);
+  transform: translate(-50%, -50%) scale(1.25);
+  filter: saturate(1.4) brightness(1.1) contrast(1.1);
+  transition: opacity 0.2s, filter 0.2s;
+}

@@ -1,0 +1,245 @@
+{
+  "title": "Diplomacy",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "bilateral-relations",
+      "label": "Bilateral Relations",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Major Powers",
+            "items": [
+              "United States",
+              "China",
+              "Russia",
+              "India",
+              "United Kingdom",
+              "France",
+              "Germany"
+            ]
+          },
+          {
+            "title": "Regional Neighbors",
+            "items": [
+              "Neighbor A (border state 1)",
+              "Neighbor B (border state 2)",
+              "Neighbor C (maritime neighbor)",
+              "Neighbor D (historical rival)",
+              "Neighbor E (strategic ally)"
+            ]
+          },
+          {
+            "title": "Key Economic Partners",
+            "items": [
+              "Japan",
+              "South Korea",
+              "Brazil",
+              "Turkey",
+              "Saudi Arabia",
+              "United Arab Emirates",
+              "Singapore"
+            ]
+          },
+          {
+            "title": "Special & Historical Partners",
+            "items": [
+              "Diaspora host countries",
+              "Former colonial powers",
+              "Long-standing treaty allies",
+              "Cultural affinity partners",
+              "Energy supply partners"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "multilateral-organizations",
+      "label": "Multilateral Organizations",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Global Institutions",
+            "items": [
+              "United Nations (UN)",
+              "World Trade Organization (WTO)",
+              "International Monetary Fund (IMF)",
+              "World Bank",
+              "International Atomic Energy Agency (IAEA)"
+            ]
+          },
+          {
+            "title": "Regional & Continental Bodies",
+            "items": [
+              "European Union (EU) – association / candidate status",
+              "African Union (AU)",
+              "Organization of American States (OAS)",
+              "ASEAN (observer / dialogue partner)",
+              "Arab League (dialogue partner)"
+            ]
+          },
+          {
+            "title": "Security & Defense Alliances",
+            "items": [
+              "NATO (partner / aspirant)",
+              "Collective Security Treaty Organization (CSTO)",
+              "Shanghai Cooperation Organisation (SCO)",
+              "Five Eyes (intelligence sharing)",
+              "Quad (dialogue partner)"
+            ]
+          },
+          {
+            "title": "Economic & Trade Blocs",
+            "items": [
+              "BRICS (member / partner)",
+              "G20",
+              "G7 (guest / outreach)",
+              "Mercosur (dialogue partner)",
+              "African Continental Free Trade Area (AfCFTA)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "treaties-agreements",
+      "label": "Treaties & Agreements",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Trade & Economic Agreements",
+            "items": [
+              "Free Trade Agreements (FTA)",
+              "Customs Union arrangements",
+              "Double Taxation Avoidance Agreements",
+              "Bilateral Investment Treaties (BITs)",
+              "Energy Charter Treaty participation"
+            ]
+          },
+          {
+            "title": "Security & Defense Pacts",
+            "items": [
+              "Mutual Defense Agreements",
+              "Status of Forces Agreements (SOFA)",
+              "Arms Control Treaties",
+              "Non-Proliferation Treaty commitments",
+              "Cybersecurity cooperation pacts"
+            ]
+          },
+          {
+            "title": "Environmental & Climate Agreements",
+            "items": [
+              "Paris Agreement commitments",
+              "Biodiversity Convention",
+              "Montreal Protocol (ozone)",
+              "Minamata Convention (mercury)",
+              "Regional seas conventions"
+            ]
+          },
+          {
+            "title": "Human Rights & Migration",
+            "items": [
+              "Geneva Conventions & protocols",
+              "Refugee Convention & protocols",
+              "Human trafficking protocols",
+              "ILO labor conventions",
+              "Council of Europe conventions (if applicable)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "diplomatic-network",
+      "label": "Diplomatic Network",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Embassies & Consulates",
+            "items": [
+              "Resident embassies abroad",
+              "Honorary consulates",
+              "Consular sections",
+              "Trade & cultural offices",
+              "Permanent missions to international organizations"
+            ]
+          },
+          {
+            "title": "Key Personnel",
+            "items": [
+              "Ambassadors & envoys",
+              "Chargé d'affaires",
+              "Consuls General",
+              "Defense attachés",
+              "Commercial & cultural attachés"
+            ]
+          },
+          {
+            "title": "Diaspora Engagement",
+            "items": [
+              "Diaspora councils",
+              "Diaspora voting rights",
+              "Remittance channels",
+              "Cultural centers abroad",
+              "Diaspora investment promotion"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "current-diplomacy",
+      "label": "Current Diplomacy",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Ongoing Negotiations",
+            "items": [
+              "Trade agreement renewal",
+              "Border demarcation talks",
+              "Energy transit agreements",
+              "Joint military exercises planning",
+              "Climate cooperation MOU"
+            ]
+          },
+          {
+            "title": "Active Crises & Disputes",
+            "items": [
+              "Maritime boundary dispute",
+              "Sanctions response strategy",
+              "Cyber incident attribution",
+              "Refugee flow management",
+              "Proxy conflict mediation"
+            ]
+          },
+          {
+            "title": "Upcoming Summits & Visits",
+            "items": [
+              "Bilateral state visits",
+              "G20 / BRICS summit participation",
+              "Regional organization summit",
+              "UN General Assembly side meetings",
+              "Multilateral climate conference"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "Production",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "extraction",
+      "label": "Extraction",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Construction Rocks",
+            "items": [
+              "Stone",
+              "Gravel",
+              "Sand",
+              "Clay",
+              "Limestone",
+              "Gypsum",
+              "Phosphates"
+            ]
+          },
+          {
+            "title": "Industrial Metals",
+            "items": [
+              "Iron Ore",
+              "Aluminium Ores",
+              "Copper",
+              "Zinc",
+              "Lead",
+              "Tin",
+              "Steel Alloys (nickel, chromium, manganese, titanium ore)"
+            ]
+          },
+          {
+            "title": "Energy Resources",
+            "items": [
+              "Coal",
+              "Oil",
+              "Natural Gas",
+              "Battery Metals (lithium, cobalt & graphite)",
+              "Nuclear (uranium & thorium)"
+            ]
+          },
+          {
+            "title": "Advanced & Strategic Materials",
+            "items": [
+              "Refractory Metals (tungsten, molybdenum, rhenium, hafnium, tantalum, niobium)",
+              "Semiconductors (gallium, indium, germanium, tellurium)",
+              "Rare Earth Elements (neodymium, dysprosium, terbium, yttrium, lanthanum)",
+              "Noble Gases (xenon, krypton, neon, argon, radon)",
+              "Helium-3"
+            ]
+          },
+          {
+            "title": "Precious & Luxury Resources",
+            "items": [
+              "Gold",
+              "Silver",
+              "Platinum Group Metals (platinum, palladium, rhodium, iridium, osmium, ruthenium)",
+              "Gemstones (diamonds, rubies, sapphires, emeralds, opals, jade, tanzanite, alexandrite)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature",
+      "label": "Nature",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Agriculture",
+            "items": [
+              "Crops",
+              "Fruit Trees",
+              "Plants",
+              "Forestry",
+              "Flora Preservation"
+            ]
+          },
+          {
+            "title": "Wildlife",
+            "items": [
+              "Fauna Conservation (shelters, kennels, zoos, reserves, captivity resorts)",
+              "Hunting",
+              "Fishing",
+              "Ranching",
+              "Aquaculture"
+            ]
+          },
+          {
+            "title": "Water",
+            "items": []
+          },
+          {
+            "title": "Energy",
+            "items": []
+          },
+          {
+            "title": "Environment",
+            "items": [
+              "Waste Recycling",
+              "Wastewater",
+              "Emissions",
+              "Chemicals",
+              "Biodiversity"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "factories",
+      "label": "Factories",
+      "active": false,
+      "content": {
+        "placeholder": true,
+        "text": "Factories and industrial manufacturing overview coming soon.\n\nPlanned content: heavy industry, light manufacturing, assembly plants, automation level, output efficiency, supply chain dependencies, energy consumption…"
+      }
+    },
+    {
+      "id": "commerce",
+      "label": "Commerce",
+      "active": false,
+      "content": {
+        "placeholder": true,
+        "text": "Commerce, trade, markets and distribution data coming soon.\n\nPlanned content: domestic trade volume, export/import balance, retail & wholesale, logistics infrastructure, black market size, trade agreements impact…"
+      }
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "active": false,
+      "content": {
+        "placeholder": true,
+        "text": "Services sector (finance, tourism, transport, IT, education, health…) coming soon.\n\nPlanned content: service GDP share, tourism revenue, financial services maturity, digital economy, healthcare access, education quality indicators…"
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

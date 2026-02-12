@@ -1,0 +1,232 @@
+{
+  "title": "Politics",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "power-network",
+      "label": "Power Network",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Legislative",
+            "items": [
+              "Parliament / Congress",
+              "Senate / Upper House",
+              "Committees & Commissions",
+              "Legislative drafting office",
+              "Opposition coordination",
+              "Lobby & interest groups influence"
+            ]
+          },
+          {
+            "title": "Executive",
+            "items": [
+              "President / Prime Minister",
+              "Cabinet & Ministers",
+              "Presidential administration",
+              "Prime Minister's Office",
+              "Government spokesperson",
+              "Emergency powers coordination"
+            ]
+          },
+          {
+            "title": "Judicial",
+            "items": [
+              "Supreme / Constitutional Court",
+              "General courts",
+              "Prosecutor General / DA's Office",
+              "Judicial appointments council",
+              "Anti-corruption courts",
+              "Special tribunals"
+            ]
+          },
+          {
+            "title": "Local",
+            "items": [
+              "Governors / Regional leaders",
+              "Mayors & city councils",
+              "Municipal administrations",
+              "Local party branches",
+              "Community leaders & influencers",
+              "Public opinion shaping networks"
+            ]
+          },
+          {
+            "title": "Key Appointments",
+            "items": [
+              "Army Chief of Staff",
+              "Police Commissioner",
+              "Intelligence agency directors",
+              "Central Bank governor",
+              "Prosecutor General",
+              "Ambassadors & envoys",
+              "State media leadership"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "decisions",
+      "label": "Decisions",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Laws",
+            "items": [
+              "Budget law",
+              "Tax code amendments",
+              "Criminal code reform",
+              "Labor law changes",
+              "Environmental protection act",
+              "National security law"
+            ]
+          },
+          {
+            "title": "Decrees",
+            "items": [
+              "State of emergency decree",
+              "Martial law declaration",
+              "Amnesty decree",
+              "Economic stimulus package",
+              "Mobilization order",
+              "Curfew imposition"
+            ]
+          },
+          {
+            "title": "Nominations",
+            "items": [
+              "Minister appointments",
+              "Ambassador nominations",
+              "Central Bank board",
+              "Supreme Court justices",
+              "Prosecutor General",
+              "Military high command"
+            ]
+          },
+          {
+            "title": "Resignations",
+            "items": [
+              "Minister resignation",
+              "Governor dismissal",
+              "Judge impeachment",
+              "Party leader stepping down",
+              "Advisor / aide resignation",
+              "Cabinet collective resignation"
+            ]
+          },
+          {
+            "title": "Public Recruitment Exams",
+            "items": [
+              "Civil service entry exam",
+              "Judicial career competition",
+              "Police academy admission",
+              "Diplomatic service exam",
+              "Military officer training",
+              "Public procurement auditors"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "propaganda",
+      "label": "Propaganda",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Characters",
+            "items": []
+          },
+          {
+            "title": "Organizations / Companies / Associations / Parties",
+            "items": []
+          },
+          {
+            "title": "Nations",
+            "items": []
+          },
+          {
+            "title": "International Organizations",
+            "items": []
+          },
+          {
+            "title": "Ideologies / Religions / Ethnicities",
+            "items": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Bilateral Relations",
+            "items": []
+          },
+          {
+            "title": "Multilateral Organizations",
+            "items": []
+          },
+          {
+            "title": "Trade Agreements",
+            "items": []
+          },
+          {
+            "title": "Sanctions & Embargoes",
+            "items": []
+          },
+          {
+            "title": "Peacekeeping & Mediation",
+            "items": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Internal Security",
+            "items": []
+          },
+          {
+            "title": "External Threats",
+            "items": []
+          },
+          {
+            "title": "Cyber & Information Security",
+            "items": []
+          },
+          {
+            "title": "Border & Migration Control",
+            "items": []
+          },
+          {
+            "title": "Military Readiness",
+            "items": []
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

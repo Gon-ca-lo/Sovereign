@@ -1,0 +1,304 @@
+:root {
+  --logo-gold1: #f2d98a;
+  --logo-gold2:   #d6b45f;
+  --logo-gold3:  #a07c2a;
+  --logo-gold4:  #6f5320;
+  --logo-gold5: linear-gradient(135deg, #f2d98a 0%, #e3c874 25%, #cfa64f 50%, #a07c2a 75%, #6f5320 100%); /* background: var(--) */
+  --logo-gold6: linear-gradient(135deg, #f2d98a 0%, #e3c874 22%, #cfa64f 50%, #a07c2a 78%, #6f5320 100%),
+                radial-gradient(circle at top left, rgba(255,255,255,0.15), transparent 60%); /* bg: var + bg-blend-mode: overlay */
+  --logo-bg1: #141210;
+  --logo-bg2: radial-gradient(circle at top, #1c1916 0%, #141210 45%, #0e0d0b 100%); /* bg: var */
+  --logo-bg3: radial-gradient(circle at top, #26231f 0%, #1b1916 50%, #12100e 100%); /* bg: var */
+  --logo-bg4: radial-gradient(circle at top, #151311 0%, #0f0e0c 50%, #090807 100%); /* bg: var */
+  --logo-txt: linear-gradient(135deg, #f2d98a, #cfa64f, #6f5320); /* + -webkit-bg-clip: txt; -webkit-txt-fill-col: transparent */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: system-ui, -apple-system, BlinkMacOS, "Segoe UI", Roboto, sans-serif;
+  background: #0a1621;
+  color: #e0e1dd;
+  min-height: 100vh;
+  padding: 16px;
+  line-height: 1.5;
+  overflow: hidden;
+}
+
+/* === HEADER === */
+header {
+  margin-bottom: 5px;
+  border: 1px solid #415a77;
+  border-radius: 12px;
+  background: #1b263b;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap; 
+  gap: 24px;
+}
+#character-btn, #faction-btn {
+  height: 60px;
+  width: 60px;
+  border: 4px solid #778da9;
+  border-radius: 50%;
+  background: #2a3d5a url('https://flagcdn.com/w320/pt.png') center/cover no-repeat;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+
+#nation-details {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+#nation-details h4 {
+  margin: 0;
+  font-size: 15px;
+  color: #a3c4f3;
+}
+#nation-details p, #nation-details div {
+  margin: 2px 0;
+  font-size: 1.1rem;
+  color: #c9d1d9;
+}
+#nation-details span {
+  font-weight: 700;
+  color: #ffd60a;
+}
+
+/* === NAV === */
+#nav {
+  position: absolute;
+  top: calc(0px + 22px + 60px);
+  left: 50%;
+  height: calc(100vh - 5px - 60px - 40px - 4px); /* 5px header margin-bottom; 60px header; 40px footer; 5px footer margin-top */
+  width: calc(100% - 16px - 16px);
+  z-index: 2;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 16px;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+#left-nav, #right-nav {
+  position: absolute;
+  bottom: 40px;
+  height: auto;
+  width: auto;
+  z-index: 4;
+  border-radius: 50%;
+  pointer-events: none;
+  background-color: #1b263b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#left-nav { left: 40px; }
+#right-nav { right: 40px; }
+
+#decisions-btn, #season {
+  position: relative;
+  top: 0%;
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  border: 4px solid #415a77;
+  box-shadow: 0 6px 20px rgba(42,107,90,0.5);
+  overflow: hidden;
+  z-index: 3;
+  cursor: pointer; /* replace by a cool one (custom logo) */
+  pointer-events: auto;
+  transform: translateY(-50%);
+}
+#decisions-btn {
+  left: 0%;
+  transform: translateX(-0%);
+}
+#season {
+  right: 0%;
+  transform: translateX(-0%);
+}
+#nav-btn9:hover {
+  box-shadow: 0 10px 30px rgba(42,107,90,0.7);
+}
+
+.nav-btn {
+  z-index: 5;
+  height: 50px;
+  width: 50px;
+  border: 2px solid #91ff00;
+  border-radius: 50%;
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  pointer-events: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+.nav-btn:hover {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+}
+.nav-btn.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  --radius: 70px; /* adjust distance to centre */
+  transform-origin: center center;
+}
+
+#left-nav .nav-btn.orbit {
+  height: 35px;
+  width: 35px;
+}
+#research-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(-45deg) translateY(calc(-1 * var(--radius))) rotate(45deg);
+}
+#production-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(0deg)   translateY(calc(-1 * var(--radius))) rotate(0deg);
+}
+#resources-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(45deg)  translateY(calc(-1 * var(--radius))) rotate(-45deg);
+}
+#politics-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(90deg)  translateY(calc(-1 * var(--radius))) rotate(-90deg);
+}
+#diplomacy-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(135deg) translateY(calc(-1 * var(--radius))) rotate(-135deg);
+}
+#security-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(180deg) translateY(calc(-1 * var(--radius))) rotate(-180deg);
+}
+#underworld-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(225deg) translateY(calc(-1 * var(--radius))) rotate(-225deg);
+}
+#expeditions-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(270deg) translateY(calc(-1 * var(--radius))) rotate(-270deg);
+}
+
+#help-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(0deg) translateY(calc(-1 * var(--radius) / 1.1)) rotate(0deg);
+}
+#end-turn-btn {
+  cursor: pointer; /* replace by a cool one (custom btn theme - extend to modal cursor as well) */
+  transform: translate(-50%, -50%) rotate(90deg) translateY(calc(-1 * var(--radius) / 1.4)) rotate(-90deg);
+}
+#help-btn:hover, #end-turn-btn:hover {
+  background: #3a8b7a;
+  box-shadow: 0 8px 24px rgba(42,107,90,0.7);
+}
+#date {
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  min-width: 140px;
+  z-index: 3;
+  border: 1px solid #415a77;
+  border-radius: 8px;
+  padding: 8px 16px;
+  background: #1b263b;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+  color: #a3c4f3;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transform: translateX(-50%);
+}
+
+.nav-img {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#season-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* === NOTIFS === */
+#notifs {
+  position: fixed;
+  top: 5px;
+  right: 15px;
+  width: 320px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+#notifs-btns {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 12px;
+}
+#inbox {
+  position: relative;
+}
+#inbox-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background: #e63946;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 2px 8px rgba(230,57,70,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notifs-card {
+  border: 1px solid #415a77;
+  border-radius: 12px;
+  padding: 16px 0 16px 16px;
+  width: 300px;
+  background: #1b263b;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+.notifs-card h3 {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+  text-align: center;
+  color: #a3c4f3;
+}
+.notifs-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #c9d1d9;
+}
+
+/* === FOOTER === */
+#footer {
+  margin-top: 5px;
+  height: 40px;
+  width: 100%;
+  background-color: red;
+}
+
+
+.btn-key-animation {
+  background: rgba(191, 255, 0, 0.319) !important;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}

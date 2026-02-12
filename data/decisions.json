@@ -1,0 +1,241 @@
+{
+  "title": "Decisions",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "economic",
+      "label": "Economic Decisions",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Resource Allocation",
+            "items": [
+              "Prioritize mining investments",
+              "Implement sustainable harvesting quotas",
+              "Nationalize key resource sectors",
+              "Subsidize green extraction technologies",
+              "Negotiate resource export contracts",
+              "Establish resource reserve funds",
+              "Launch resource diversification initiatives"
+            ]
+          },
+          {
+            "title": "Production Optimization",
+            "items": [
+              "Upgrade manufacturing infrastructure",
+              "Introduce automation incentives",
+              "Regulate supply chain monopolies",
+              "Promote industrial clusters",
+              "Invest in quality certification programs",
+              "Adjust production taxes and tariffs",
+              "Support SME production grants"
+            ]
+          },
+          {
+            "title": "Trade & Market Policies",
+            "items": [
+              "Impose export tariffs on strategic goods",
+              "Negotiate bilateral trade deals",
+              "Launch import substitution programs",
+              "Regulate foreign investment in key sectors",
+              "Establish state trading companies",
+              "Implement price controls on essentials",
+              "Create export promotion agencies"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "social-political",
+      "label": "Social & Political Decisions",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Governance Reforms",
+            "items": [
+              "Decentralize administrative powers",
+              "Launch anti-corruption campaigns",
+              "Reform electoral systems",
+              "Implement term limits for officials",
+              "Create citizen participation platforms",
+              "Establish independent oversight bodies",
+              "Promote gender quota policies"
+            ]
+          },
+          {
+            "title": "Faction & Character Management",
+            "items": [
+              "Appoint key faction advisors",
+              "Conduct leadership training programs",
+              "Resolve internal faction disputes",
+              "Expand faction influence networks",
+              "Recruit new faction members",
+              "Review character skill assignments",
+              "Initiate faction restructuring"
+            ]
+          },
+          {
+            "title": "Public Order & Stability",
+            "items": [
+              "Declare states of emergency",
+              "Impose curfews or restrictions",
+              "Launch propaganda campaigns",
+              "Reform media ownership laws",
+              "Increase funding for social programs",
+              "Implement amnesty programs",
+              "Conduct loyalty purges"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "security-defense",
+      "label": "Security & Defense Decisions",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Internal Security Measures",
+            "items": [
+              "Enhance border surveillance systems",
+              "Launch cyber defense initiatives",
+              "Reform police training protocols",
+              "Establish rapid response units",
+              "Implement community policing programs",
+              "Upgrade prison rehabilitation systems",
+              "Counter organized crime operations"
+            ]
+          },
+          {
+            "title": "External & Underworld Operations",
+            "items": [
+              "Authorize covert operations abroad",
+              "Disrupt shadow economy networks",
+              "Negotiate underworld informant deals",
+              "Launch anti-smuggling campaigns",
+              "Strengthen alliance military exercises",
+              "Develop asymmetric warfare capabilities",
+              "Invest in intelligence sharing platforms"
+            ]
+          },
+          {
+            "title": "Military Modernization",
+            "items": [
+              "Increase defense budget allocation",
+              "Procure advanced weapon systems",
+              "Expand special forces capabilities",
+              "Modernize air defense networks",
+              "Develop domestic arms industry",
+              "Conduct large-scale military exercises",
+              "Reform conscription system"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "international-diplomatic",
+      "label": "International & Diplomatic Decisions",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Treaty & Alliance Choices",
+            "items": [
+              "Ratify international trade pacts",
+              "Join regional security alliances",
+              "Renew diplomatic immunity agreements",
+              "Initiate peace negotiation processes",
+              "Impose or lift sanctions",
+              "Host international summits",
+              "Establish cultural exchange programs"
+            ]
+          },
+          {
+            "title": "Expedition & Global Reach",
+            "items": [
+              "Fund scientific expedition teams",
+              "Approve resource exploration missions",
+              "Partner with foreign expedition groups",
+              "Establish expedition safety protocols",
+              "Claim territorial expedition rights",
+              "Share expedition data internationally",
+              "Launch joint space/ocean ventures"
+            ]
+          },
+          {
+            "title": "Foreign Aid & Influence",
+            "items": [
+              "Provide humanitarian aid packages",
+              "Offer development loans/grants",
+              "Fund foreign political movements",
+              "Establish soft power initiatives",
+              "Launch disinformation countermeasures",
+              "Negotiate debt relief deals",
+              "Host refugee resettlement programs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "innovation-future",
+      "label": "Innovation & Future Decisions",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Research Priorities",
+            "items": [
+              "Allocate R&D budget increases",
+              "Establish national research centers",
+              "Promote university-industry partnerships",
+              "Fund breakthrough technology grants",
+              "Implement intellectual property reforms",
+              "Attract foreign research talent",
+              "Launch AI & quantum initiatives"
+            ]
+          },
+          {
+            "title": "Long-Term Planning",
+            "items": [
+              "Adopt sustainable development goals",
+              "Create future scenario task forces",
+              "Invest in climate adaptation research",
+              "Develop national AI strategy",
+              "Plan space program milestones",
+              "Establish ocean exploration agency",
+              "Fund demographic transition studies"
+            ]
+          },
+          {
+            "title": "Underworld & Grey Zone Innovation",
+            "items": [
+              "Develop covert tech for intelligence",
+              "Fund black-budget R&D projects",
+              "Create deniable asset programs",
+              "Establish shadow supply chains",
+              "Invest in cyber-offensive capabilities",
+              "Develop private military tech",
+              "Launch grey-zone influence operations"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

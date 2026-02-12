@@ -1,0 +1,149 @@
+{
+  "title": "Faction Overview",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "economy",
+      "label": "Economy",
+      "active": true,
+      "content": {
+        "metrics": [
+          {
+            "title": "Taxes",
+            "visual": "pizza",
+            "stats": "High evasion in upper brackets • Progressive but inefficient",
+            "issues": "Tax base erosion, black economy estimated at 18–22%",
+            "decisionBtn": "Adjust Tax Policy"
+          },
+          {
+            "title": "Employment",
+            "visual": "bar-sector + pie-age",
+            "stats": "Youth unemployment 24.8% • Skills mismatch in 41% of vacancies",
+            "issues": "Aging workforce, low participation of women in STEM",
+            "decisionBtn": "Employment Program"
+          },
+          {
+            "title": "Inflation",
+            "visual": "bar-time-series",
+            "stats": "Headline 5.7% • Core 3.1% • Energy & food driven",
+            "issues": "Supply chain fragility • Wage-price spiral risk low but rising",
+            "decisionBtn": "Monetary Measures"
+          },
+          {
+            "title": "Health",
+            "stats": "Waiting lists +18% YoY • Life expectancy 81.2 years",
+            "issues": "Aging population pressure • Staff shortages in rural areas",
+            "decisionBtn": "Health Reform"
+          },
+          {
+            "title": "Education",
+            "stats": "PISA scores below OECD average • Teacher vacancy rate 7.2%",
+            "issues": "Declining STEM enrollment • Regional disparities",
+            "decisionBtn": "Education Investment"
+          },
+          {
+            "title": "Crime",
+            "stats": "Organized crime in ports ↑ • Property crime stable",
+            "issues": "Cybercrime +34% • Low conviction rate for white-collar crime",
+            "decisionBtn": "Crime Prevention Plan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "society",
+      "label": "Society",
+      "active": false,
+      "content": {
+        "metrics": [
+          {
+            "title": "Culture",
+            "stats": "Strong national identity • Tourism supports heritage preservation",
+            "issues": "Youth disengagement from traditional arts • Digital cultural consumption rising",
+            "decisionBtn": "Cultural Promotion"
+          },
+          {
+            "title": "Religion",
+            "stats": "Catholic affiliation -12% in 10 years • Secular rise +19%",
+            "issues": "Decline in church attendance • Tensions in multicultural areas",
+            "decisionBtn": "Religious Policy"
+          },
+          {
+            "title": "Ethnicity",
+            "stats": "Homogeneous population (92%) • Slow diversification (+0.8%/year)",
+            "issues": "Integration challenges in urban centers • Rural resistance to immigration",
+            "decisionBtn": "Integration Program"
+          },
+          {
+            "title": "Ideology",
+            "stats": "Polarization index +22% in 5 years • Populism vote share 28%",
+            "issues": "Rising distrust in institutions • Echo chambers on social media",
+            "decisionBtn": "Social Cohesion"
+          },
+          {
+            "title": "Politics",
+            "stats": "Institutional trust 34% • Fragmented parliament (7 parties)",
+            "issues": "Coalition instability • Voter turnout decline (-9% since 2015)",
+            "decisionBtn": "Political Reform"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "active": false,
+      "content": {
+        "placeholder": true,
+        "text": "Diplomatic relations, alliances, trade agreements and international standing overview coming soon.\n\nPlanned content: bilateral/multilateral relations heatmap, influence index, sanctions status, key ambassadors, ongoing negotiations…"
+      }
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "active": false,
+      "content": {
+        "metrics": [
+          {
+            "title": "Environmental",
+            "visual": "bar-meter-icons",
+            "stats": "Wildfires +28% • Coastal erosion risk high • Air quality moderate",
+            "issues": "Climate vulnerability index rising • Insufficient adaptation funding",
+            "decisionBtn": "Environmental Plan"
+          },
+          {
+            "title": "Passive",
+            "visual": "bar-meter-icons",
+            "stats": "Epidemic risk low • Occasional protests (12 major events last year)",
+            "issues": "Social tension hotspots in urban peripheries",
+            "decisionBtn": "Civil Protection"
+          },
+          {
+            "title": "Active",
+            "visual": "bar-meter-icons",
+            "stats": "Terrorism threat level low • Organized crime & cyber ↑",
+            "issues": "Port infiltration • Ransomware attacks +41%",
+            "decisionBtn": "Internal Security"
+          },
+          {
+            "title": "External",
+            "visual": "bar-meter-icons",
+            "stats": "Espionage & hybrid threats from 2 major powers",
+            "issues": "Cyber-intelligence leaks • Border provocations",
+            "decisionBtn": "Counter-Intelligence"
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

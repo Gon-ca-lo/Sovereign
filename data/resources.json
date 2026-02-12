@@ -1,0 +1,292 @@
+{
+  "title": "Resources",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "food-drink",
+      "label": "Food / Drink Resources",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Cereals & Staples",
+            "items": [
+              "Wheat",
+              "Rice",
+              "Corn / Maize",
+              "Barley",
+              "Oats",
+              "Rye",
+              "Potatoes"
+            ]
+          },
+          {
+            "title": "Meat & Animal Products",
+            "items": [
+              "Beef",
+              "Pork",
+              "Poultry (chicken, turkey)",
+              "Lamb / Mutton",
+              "Fish (fresh & farmed)",
+              "Eggs",
+              "Dairy (milk, cheese, butter)"
+            ]
+          },
+          {
+            "title": "Fruits & Vegetables",
+            "items": [
+              "Apples",
+              "Citrus (oranges, lemons, limes)",
+              "Tomatoes",
+              "Onions",
+              "Carrots",
+              "Potatoes",
+              "Berries (strawberries, blueberries, raspberries)"
+            ]
+          },
+          {
+            "title": "Beverages & Stimulants",
+            "items": [
+              "Coffee beans",
+              "Tea leaves",
+              "Cocoa beans",
+              "Sugar cane / beet",
+              "Wine grapes",
+              "Hops (for beer)",
+              "Barley (for beer & whiskey)"
+            ]
+          },
+          {
+            "title": "Seafood & Aquaculture",
+            "items": [
+              "Salmon",
+              "Tuna",
+              "Shrimp",
+              "Mussels & oysters",
+              "Cod",
+              "Seaweed (nori, kelp)",
+              "Fishmeal & oil"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-natural",
+      "label": "Raw / Natural Economic Resources",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Timber & Forestry",
+            "items": [
+              "Softwood logs (pine, spruce)",
+              "Hardwood logs (oak, beech)",
+              "Pulpwood",
+              "Firewood",
+              "Cork bark",
+              "Natural rubber (latex)",
+              "Bamboo"
+            ]
+          },
+          {
+            "title": "Base Ores & Minerals",
+            "items": [
+              "Iron ore",
+              "Bauxite (aluminium ore)",
+              "Copper ore",
+              "Zinc ore",
+              "Lead ore",
+              "Tin ore",
+              "Phosphate rock"
+            ]
+          },
+          {
+            "title": "Energy Raw Materials",
+            "items": [
+              "Crude oil",
+              "Natural gas",
+              "Coal (thermal & coking)",
+              "Uranium ore",
+              "Thorium ore",
+              "Oil sands / bitumen",
+              "Shale gas"
+            ]
+          },
+          {
+            "title": "Agricultural Raw Materials",
+            "items": [
+              "Cotton (raw fibre)",
+              "Flax (fibre)",
+              "Hemp (fibre)",
+              "Sugar cane",
+              "Soybeans (raw)",
+              "Palm fruit (oil)",
+              "Tobacco leaves"
+            ]
+          },
+          {
+            "title": "Animal Raw Materials",
+            "items": [
+              "Raw hides & skins",
+              "Wool (raw fleece)",
+              "Silk cocoons",
+              "Feathers & down",
+              "Bone & horn",
+              "Animal fats (tallow)",
+              "Beeswax"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "produced-transformed",
+      "label": "Produced / Transformed Economic Resources",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Metals & Alloys",
+            "items": [
+              "Steel (crude & finished)",
+              "Aluminium (ingots & sheets)",
+              "Copper (refined cathodes)",
+              "Zinc (ingots)",
+              "Lead (ingots)",
+              "Nickel alloys",
+              "Titanium alloys"
+            ]
+          },
+          {
+            "title": "Chemicals & Plastics",
+            "items": [
+              "Petrochemicals (ethylene, propylene)",
+              "Fertilizers (NPK, urea)",
+              "Plastics (PE, PP, PVC, PET)",
+              "Synthetic rubber",
+              "Paints & coatings",
+              "Industrial gases (oxygen, nitrogen)",
+              "Acids (sulphuric, nitric)"
+            ]
+          },
+          {
+            "title": "Refined Energy Products",
+            "items": [
+              "Gasoline",
+              "Diesel",
+              "Jet fuel",
+              "Liquefied natural gas (LNG)",
+              "Electricity (generated)",
+              "Biodiesel",
+              "Hydrogen (produced)"
+            ]
+          },
+          {
+            "title": "Processed Food & Drinks",
+            "items": [
+              "Refined sugar",
+              "Vegetable oils (soy, palm, sunflower)",
+              "Flour (wheat, corn)",
+              "Canned / preserved food",
+              "Frozen food",
+              "Bottled water",
+              "Soft drinks & juices"
+            ]
+          },
+          {
+            "title": "Construction & Industrial Materials",
+            "items": [
+              "Cement",
+              "Concrete (ready-mix)",
+              "Bricks & tiles",
+              "Glass (flat & container)",
+              "Asphalt",
+              "Gypsum boards",
+              "Insulation (fibreglass, foam)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "military-economic",
+      "label": "Military Economic Resources",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Strategic Metals & Alloys",
+            "items": [
+              "Titanium (sponge & ingots)",
+              "Tungsten (concentrate & carbide)",
+              "Niobium (ferroniobium)",
+              "Tantalum (capacitors grade)",
+              "Rhenium (superalloy additive)",
+              "Molybdenum (ferromolybdenum)",
+              "Cobalt (high-purity)"
+            ]
+          },
+          {
+            "title": "Rare Earths & Electronics Materials",
+            "items": [
+              "Neodymium (magnets)",
+              "Dysprosium (magnets)",
+              "Praseodymium",
+              "Gallium (semiconductors)",
+              "Germanium",
+              "Indium",
+              "Hafnium"
+            ]
+          },
+          {
+            "title": "Explosives & Propellants",
+            "items": [
+              "Ammonium nitrate",
+              "RDX (hexogen)",
+              "HMX (octogen)",
+              "Gunpowder (black powder)",
+              "Rocket propellant precursors",
+              "Smokeless powder",
+              "Detonators & fuses"
+            ]
+          },
+          {
+            "title": "Armour & Protective Materials",
+            "items": [
+              "Ballistic steel",
+              "Ceramic armour plates",
+              "Kevlar / Aramid fibre",
+              "UHMWPE (Dyneema)",
+              "Titanium armour",
+              "Carbon fibre composites",
+              "Graphene-enhanced materials"
+            ]
+          },
+          {
+            "title": "Military Fuel & Energy",
+            "items": [
+              "Jet fuel (JP-8 / F-34)",
+              "Military diesel",
+              "Lithium batteries (military grade)",
+              "Uranium (enriched for reactors)",
+              "Thorium (research)",
+              "Synthetic fuels",
+              "Hydrogen fuel cells"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

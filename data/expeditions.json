@@ -1,0 +1,253 @@
+{
+  "title": "Expeditions",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "space",
+      "label": "Space Expeditions",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Orbital & Near-Earth",
+            "items": [
+              "Low Earth Orbit (LEO) missions",
+              "Space station resupply & maintenance",
+              "Satellite deployment & repair",
+              "Space debris removal operations",
+              "Microgravity research platforms",
+              "Commercial orbital tourism",
+              "Orbital manufacturing tests"
+            ]
+          },
+          {
+            "title": "Lunar & Cislunar",
+            "items": [
+              "Lunar south pole landings",
+              "Lunar resource prospecting (water ice)",
+              "Cislunar gateway station support",
+              "Lunar far side radio telescope",
+              "Lunar lava tube exploration",
+              "Permanent lunar base precursors",
+              "Moon-Mars transit rehearsal"
+            ]
+          },
+          {
+            "title": "Mars & Deep Space",
+            "items": [
+              "Mars sample return mission",
+              "Mars surface habitat prototypes",
+              "Asteroid mining prospecting",
+              "Mars atmospheric analysis",
+              "Phobos & Deimos flyby",
+              "Deep space propulsion tests",
+              "Interstellar precursor probes"
+            ]
+          },
+          {
+            "title": "Space Tourism & Private",
+            "items": [
+              "Suborbital tourism flights",
+              "Orbital tourism missions",
+              "Private lunar flyby",
+              "Space hotel / station visits",
+              "Private satellite launches",
+              "Commercial space research",
+              "Citizen science payloads"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ocean",
+      "label": "Ocean Expeditions",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Deep Sea & Abyss",
+            "items": [
+              "Mariana Trench exploration",
+              "Mid-ocean ridge vents",
+              "Abyssal plain mapping",
+              "Deep-sea mining prospecting",
+              "Bioluminescent ecosystem study",
+              "Deep-sea submersible surveys",
+              "Ocean trench seismology"
+            ]
+          },
+          {
+            "title": "Coral Reefs & Shallow Seas",
+            "items": [
+              "Great Barrier Reef monitoring",
+              "Coral bleaching recovery zones",
+              "Shallow-water archaeology",
+              "Marine protected area surveys",
+              "Seagrass & mangrove restoration",
+              "Coastal biodiversity assessment",
+              "Shark & ray migration tracking"
+            ]
+          },
+          {
+            "title": "Polar Oceans",
+            "items": [
+              "Arctic sea ice baseline study",
+              "Antarctic polynya mapping",
+              "Polar underwater volcanoes",
+              "Krill & plankton sampling",
+              "Ice shelf stability monitoring",
+              "Polar bear & seal habitat survey",
+              "Arctic shipping route feasibility"
+            ]
+          },
+          {
+            "title": "Underwater Archaeology",
+            "items": [
+              "Ancient shipwrecks (Mediterranean)",
+              "Sunken cities & ports",
+              "Lost fleet sites (Spanish Armada)",
+              "Prehistoric coastal settlements",
+              "WWII & Cold War wrecks",
+              "Treasure galleon recovery",
+              "Submerged cave systems"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "underground-ancient",
+      "label": "Underground & Ancient Sites",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Caves & Karst Systems",
+            "items": [
+              "Mammoth Cave network",
+              "Son Doong cave exploration",
+              "Cenotes & underwater caves",
+              "Paleolithic art caves",
+              "Crystal caves (Naica)",
+              "Ice caves & permafrost",
+              "Volcanic lava tubes"
+            ]
+          },
+          {
+            "title": "Ancient Subterranean Cities",
+            "items": [
+              "Derinkuyu underground city",
+              "Cappadocia hidden complexes",
+              "Petra subterranean structures",
+              "Orvieto underground tunnels",
+              "Naours underground city",
+              "Mesa Verde cliff dwellings",
+              "Ellora & Ajanta cave temples"
+            ]
+          },
+          {
+            "title": "Archaeological Tombs & Mines",
+            "items": [
+              "Valley of the Kings (unexplored tombs)",
+              "Qin Shi Huang mausoleum tunnels",
+              "Ancient Egyptian copper mines",
+              "Roman gold mines (Las Médulas)",
+              "Inca underground storage",
+              "Mesopotamian royal tombs",
+              "Pre-Columbian shaft tombs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "polar-regions",
+      "label": "Polar Regions",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Arctic Expeditions",
+            "items": [
+              "North Pole drift ice camps",
+              "Greenland ice sheet transects",
+              "Svalbard glacier monitoring",
+              "Arctic Ocean seabed mapping",
+              "Polar bear & walrus tracking",
+              "Permafrost carbon release study",
+              "Arctic indigenous knowledge integration"
+            ]
+          },
+          {
+            "title": "Antarctic Expeditions",
+            "items": [
+              "South Pole overland traverse",
+              "Ross Ice Shelf drilling",
+              "Antarctic Dry Valleys microbiology",
+              "Emperor penguin colony survey",
+              "Subglacial lake exploration (Vostok)",
+              "Antarctic volcano monitoring",
+              "Southern Ocean krill biomass"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "deserts-forests-islands",
+      "label": "Deserts, Forests & Islands",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Deserts & Arid Zones",
+            "items": [
+              "Sahara dune field mapping",
+              "Atacama hyper-arid research",
+              "Gobi fossil & dinosaur sites",
+              "Namib Desert fog oases",
+              "Rub' al Khali (Empty Quarter)",
+              "Australian Outback biodiversity",
+              "Desert meteorite collection"
+            ]
+          },
+          {
+            "title": "Uncharted Forests & Jungles",
+            "items": [
+              "Amazon uncontacted tribes zones",
+              "Congo Basin deep forest transects",
+              "New Guinea highland cloud forests",
+              "Borneo peat swamp exploration",
+              "Patagonia temperate rainforest",
+              "Southeast Asian karst forests",
+              "Madagascar unique ecosystems"
+            ]
+          },
+          {
+            "title": "Abandoned & Undiscovered Islands",
+            "items": [
+              "Bouvet Island (most remote)",
+              "Clipperton Atoll",
+              "Tristan da Cunha outer islands",
+              "Surtsey (new volcanic island)",
+              "Abandoned Pacific atolls",
+              "Svalbard ghost settlements",
+              "Uncharted Antarctic islands"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

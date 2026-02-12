@@ -1,0 +1,139 @@
+{
+  "title": "Security",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "environment",
+      "label": "Environment Security",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Preventive",
+            "items": [
+              "Forest Rangers (wildfire prevention & patrol)",
+              "Civil Protection (disaster risk mapping & early warning)",
+              "Environmental Police (illegal dumping & poaching patrols)",
+              "Coastal & Marine Guards (pollution monitoring)",
+              "Air Quality Inspectors",
+              "Flood & Erosion Control Teams",
+              "Climate Adaptation Officers"
+            ]
+          },
+          {
+            "title": "Corrective",
+            "items": [
+              "Firefighters (wildfire & structural fire response)",
+              "Lifeguards (beach & inland water rescue)",
+              "Civil Protection Rapid Response Units",
+              "Hazardous Materials Cleanup Teams",
+              "Oil Spill & Chemical Incident Response",
+              "Post-Disaster Reconstruction Teams",
+              "Environmental Damage Assessment Units"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "internal",
+      "label": "Internal Security",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Preventive",
+            "items": [
+              "Community Policing Units",
+              "Border Patrol (preventive checks & surveillance)",
+              "National Guard (public order & critical infrastructure protection)",
+              "Criminal Intelligence Analysis Teams",
+              "Cybercrime Prevention Division",
+              "Counter-Terrorism Early Warning Unit",
+              "Organized Crime Task Force (intelligence-led)"
+            ]
+          },
+          {
+            "title": "Corrective",
+            "items": [
+              "Police (general law enforcement & response)",
+              "Criminal Investigation Police (major crimes & homicide)",
+              "SWAT / Special Response Teams",
+              "Coastal Guard (maritime law enforcement & rescue)",
+              "Riot & Public Order Units",
+              "Fugitive Apprehension Teams",
+              "Hostage Rescue & High-Risk Operations"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "external",
+      "label": "External Security",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Land Army",
+            "items": [
+              "Infantry Divisions",
+              "Armored & Mechanized Brigades",
+              "Artillery Regiments",
+              "Special Forces (commando & reconnaissance)",
+              "Engineering & Construction Battalions",
+              "Logistics & Supply Corps",
+              "Medical & Field Hospital Units"
+            ]
+          },
+          {
+            "title": "Air Force",
+            "items": [
+              "Fighter Squadrons",
+              "Ground Attack & Close Air Support",
+              "Transport & Cargo Wings",
+              "Helicopter Assault & Rescue Squadrons",
+              "Air Defense & Radar Units",
+              "Drone / UAV Operations Group",
+              "Air Force Academy & Training Wing"
+            ]
+          },
+          {
+            "title": "Navy",
+            "items": [
+              "Frigate & Destroyer Flotillas",
+              "Submarine Force",
+              "Patrol & Coastal Defense Boats",
+              "Amphibious Assault Ships & Marines",
+              "Naval Aviation (maritime patrol & helicopters)",
+              "Mine Countermeasures Group",
+              "Naval Special Forces (divers & boarding teams)"
+            ]
+          },
+          {
+            "title": "Intelligence Agencies",
+            "items": [
+              "Foreign Intelligence Service",
+              "Military Intelligence Directorate",
+              "Counter-Intelligence Agency",
+              "Signals Intelligence (SIGINT) Unit",
+              "Cyber Intelligence & Defense Command",
+              "Human Intelligence (HUMINT) Networks",
+              "Strategic Analysis & Forecasting Center"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

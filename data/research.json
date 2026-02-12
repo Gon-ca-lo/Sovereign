@@ -1,0 +1,241 @@
+{
+  "title": "Research",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "materials-science",
+      "label": "Materials Science & Engineering",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Advanced Alloys & Composites",
+            "items": [
+              "High-strength titanium alloys",
+              "Graphene-enhanced steel",
+              "Ceramic-metallic composites",
+              "Self-healing polymers",
+              "Ultra-high-temperature ceramics",
+              "Nanostructured metamaterials",
+              "Lightweight ballistic armour"
+            ]
+          },
+          {
+            "title": "Energy Storage & Conversion",
+            "items": [
+              "Solid-state batteries",
+              "Next-gen lithium-sulfur cells",
+              "Hydrogen storage materials",
+              "Perovskite solar cells",
+              "Thermoelectric generators",
+              "Supercapacitors",
+              "Fusion containment materials"
+            ]
+          },
+          {
+            "title": "Strategic & Exotic Materials",
+            "items": [
+              "Rare-earth-free magnets",
+              "Room-temperature superconductors",
+              "Metamaterials for stealth",
+              "Quantum dot semiconductors",
+              "Aerogels & ultra-light insulators",
+              "Shape-memory alloys",
+              "Carbon nanotube fibers"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "biotech-life-sciences",
+      "label": "Biotech & Life Sciences",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Human Enhancement & Medicine",
+            "items": [
+              "CRISPR-based genetic therapies",
+              "Regenerative tissue engineering",
+              "Neuro-enhancement implants",
+              "Anti-aging treatments",
+              "Personalized medicine platforms",
+              "Viral vector vaccines",
+              "Organ-on-chip technology"
+            ]
+          },
+          {
+            "title": "Agriculture & Food Biotech",
+            "items": [
+              "Drought-resistant crops",
+              "Vertical farming automation",
+              "Lab-grown meat scaling",
+              "Precision fermentation proteins",
+              "Pest-resistant cultivars",
+              "Bio-fortified staples",
+              "Synthetic biology fertilizers"
+            ]
+          },
+          {
+            "title": "Biosecurity & Biodefense",
+            "items": [
+              "Rapid pathogen detection",
+              "Broad-spectrum antivirals",
+              "Synthetic biology safeguards",
+              "Bioweapon countermeasures",
+              "Gene drive containment",
+              "Epidemic modeling AI",
+              "Vaccine platform technologies"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "information-cyber",
+      "label": "Information & Cyber Technologies",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Cybersecurity & Offense",
+            "items": [
+              "Quantum-resistant encryption",
+              "AI-driven intrusion detection",
+              "Offensive cyber tools",
+              "Zero-trust architecture",
+              "Darknet monitoring systems",
+              "Blockchain security protocols",
+              "Deepfake detection"
+            ]
+          },
+          {
+            "title": "AI & Machine Intelligence",
+            "items": [
+              "General-purpose AI assistants",
+              "Autonomous decision systems",
+              "Predictive behavioral modeling",
+              "Swarm intelligence networks",
+              "Neuromorphic computing",
+              "Explainable AI frameworks",
+              "AI ethics & governance tools"
+            ]
+          },
+          {
+            "title": "Surveillance & Intelligence",
+            "items": [
+              "Mass data fusion platforms",
+              "Facial & gait recognition",
+              "Social network analysis AI",
+              "Signals intelligence automation",
+              "Open-source intelligence tools",
+              "Biometric identification systems",
+              "Predictive policing algorithms"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "energy-transport",
+      "label": "Energy & Transport Systems",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Advanced Energy Generation",
+            "items": [
+              "Small modular reactors (SMR)",
+              "Fusion power prototypes",
+              "Next-gen solar concentrators",
+              "Geothermal enhanced systems",
+              "Orbital solar power",
+              "Tidal & wave energy converters",
+              "High-altitude wind turbines"
+            ]
+          },
+          {
+            "title": "Transport & Mobility",
+            "items": [
+              "Hypersonic passenger aircraft",
+              "Maglev high-speed rail",
+              "Autonomous heavy logistics",
+              "Electric vertical takeoff vehicles",
+              "Hyperloop test corridors",
+              "Nuclear-powered cargo ships",
+              "Drone swarm logistics"
+            ]
+          },
+          {
+            "title": "Resource Extraction Technologies",
+            "items": [
+              "Autonomous deep-sea mining",
+              "Asteroid prospecting drones",
+              "In-situ resource utilization (ISRU)",
+              "Laser drilling systems",
+              "Bio-leaching for metals",
+              "Seabed nodule harvesting",
+              "Arctic drilling platforms"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "strategic-future",
+      "label": "Strategic & Future Tech",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Military & Security Tech",
+            "items": [
+              "Directed-energy weapons",
+              "Hypersonic missiles",
+              "Autonomous combat drones",
+              "Quantum radar & sensors",
+              "Exoskeleton combat suits",
+              "Swarm defense systems",
+              "Orbital kinetic weapons"
+            ]
+          },
+          {
+            "title": "Exploration & Expeditions",
+            "items": [
+              "Deep-ocean submersibles",
+              "Polar ice-core drilling rigs",
+              "Underground autonomous explorers",
+              "Lunar & Martian rovers",
+              "Space elevator prototypes",
+              "Extreme environment habitats",
+              "Bio-regenerative life support"
+            ]
+          },
+          {
+            "title": "Existential & Long-Term",
+            "items": [
+              "Geoengineering countermeasures",
+              "Asteroid deflection systems",
+              "Pandemic early-warning networks",
+              "Global climate stabilization tech",
+              "Brain-computer interfaces",
+              "Longevity & life-extension research",
+              "Interstellar probe design"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

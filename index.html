@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sovereign 2026</title>
+    <link rel="stylesheet" href="styles/map.css">
+    <link rel="stylesheet" href="styles/basic.css">
+    <link rel="stylesheet" href="styles/modalLeft.css">
+    <link rel="stylesheet" href="styles/modalRight.css">
+    <link rel="stylesheet" href="styles/modalCentre.css">
+    <script src="logic/map.js" defer></script>
+    <script src="logic/controls.js" defer></script>
+    <script src="logic/modalLeft.js" defer></script>
+    <script src="logic/modalRight.js" defer></script>
+    <script src="logic/modalTop.js" defer></script>
+    <script src="logic/economy.js" defer></script>
+    <script src="logic/society.js" defer></script>
+    <script src="logic/diplomacy.js" defer></script>
+    <script src="logic/events.js" defer></script>
+    <script src="logic/war.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <button id="character-btn" title="Character"></button>
+      <div id="nation-details">
+        <h4>Portugal</h4>
+        <p>Population: <span id="population">10.3</span> millions</p>
+        <div>Money: <span id="money">250</span> B€</span></div>
+        <div>PIB Growth: <span id="gdp">2.3</span>%</div>
+        <button id="main-menu-btn" title="Main Menu"></div>
+        <p>Leader: Sparta | Popularity: <span id="approval">50</span>%</p>
+        <div>Month: <span id="month">1</span></div>
+      </div>
+      <button id="faction-btn" title="Faction"></button>
+    </header>
+
+    <main>
+      <section id="map">
+        <!-- <img id="map-night" src="img/map-night.jpg" alt="map-night"> -->
+        <!-- <img id="map-clouds" src="img/map-clouds.png" alt="map-clouds"> -->
+        <!--
+          for the IMGs commented out:
+            1. they aren't sized right
+            2. need to figure out the right indexes and opacities
+        -->
+
+        <svg id="map-nations" viewBox="0 0 2000 1000"></svg>
+        <!--
+          for the 3 SVGs commented out:
+            1- add here in index.html by uncommenting
+            2- add data through [id].json
+            3- style through map.css
+            4- add logic through script.js
+        -->
+        <!-- <svg id="map-continents"></svg> --> 
+        <!-- <svg id="map-provinces"></svg> --> 
+        <!-- <svg id="map-cities"></svg> -->
+      </section>
+      
+      <section id="nav">
+        <div id="left-nav">
+          <button class="nav-btn orbit" id="research-btn" title="Research">
+            <img class="nav-img" src="img/research-icon.png" alt="Research">
+          </button>
+          <button class="nav-btn orbit" id="production-btn" title="Production">
+            <img class="nav-img" src="img/production-icon.png" alt="Production">
+          </button>
+          <button class="nav-btn orbit" id="resources-btn" title="Resources">
+            <img class="nav-img" src="img/resources-icon.png" alt="Resources">
+          </button>
+          <button class="nav-btn orbit" id="politics-btn" title="Politics">
+            <img class="nav-img" src="img/politics-icon.png" alt="Politics">
+          </button>
+          <button class="nav-btn orbit" id="diplomacy-btn" title="Diplomacy">
+            <img class="nav-img" src="img/diplomacy-icon.png" alt="Diplomacy">
+          </button>
+          <button class="nav-btn orbit" id="security-btn" title="Security">
+            <img class="nav-img" src="img/security-icon.png" alt="Security">
+          </button>
+          <button class="nav-btn orbit" id="underworld-btn" title="Underworld">
+            <img class="nav-img" src="img/underworld-icon.png" alt="Underworld">
+          </button>
+          <button class="nav-btn orbit" id="expeditions-btn" title="Expeditions">
+            <img class="nav-img" src="img/expeditions-icon.png" alt="Expeditions">
+          </button>
+          <button class="nav-btn" id="decisions-btn" title="Decisions">
+            <img class="nav-img" src="img/decisions-icon.png" alt="Decisions">
+          </button>
+        </div>
+
+        <div id="right-nav">
+          <div id="season">
+            <img id="season-img" src="img/spring.png" alt="Current Season">
+          </div>
+
+          <button class="nav-btn orbit" id="end-turn-btn" title="End Turn (advance 3 months)">
+            <img class="nav-img" src="img/end-turn-icon.png" alt="End Turn">
+          </button>
+
+          <button class="nav-btn orbit" id="mods-btn" title="Mods">
+            <img class="nav-img" src="img/mods-icon.png" alt="Mods">
+          </button>
+
+          <button class="nav-btn orbit" id="settings-btn" title="Settings">
+            <img class="nav-img" src="img/settings-icon.png" alt="Settings">
+          </button>
+
+          <button class="nav-btn orbit" id="help-btn" title="Help">
+            <img class="nav-img" src="img/help-icon.png" alt="Help">
+          </button>
+
+          <div id="date">
+            <span id="date-season">Spring</span> <span id="date-year">2026</span>
+          </div>
+        </div>
+
+        <nav id="notifs">
+          <div id="notifs-btns">
+            <button class="nav-btn" id="inbox-btn" title="Inbox">
+              <img class="nav-img" src="img/inbox-icon.png" alt="Inbox">
+              <div id="inbox-count"></div>
+            </button>
+            <button class="nav-btn" id="news-btn" title="News">
+              <img class="nav-img" src="img/news-icon.png" alt="News">
+            </button>
+            <button class="nav-btn" id="store-btn" title="Store">
+              <img class="nav-img" src="img/store-icon.png" alt="Store">
+            </button>
+          </div>
+          <div class="notifs-card">
+          <h3>Title</h3>
+          <p class="notifs-txt">blah bl-blah</p>
+        </nav>
+      </section>
+
+      <section id="footer">
+        <!-- Website, Forum -->
+        Credits: Sparta, ...
+        <!-- Social Media -->
+      </section>
+    </main>
+
+
+
+
+    <!-- MODAL -->
+    <section id="modalLeft">
+      <div id="modalLeft-btns">
+        <button id="modalLeft-close"> × </button>
+        <button id="modalLeft-help">  ? </button>
+      </div>
+
+      <div class="modalLeft-header">
+          <button class="modalLeft-title"        data-modal="decisions">   Decisions   </button>
+          <button class="modalLeft-title pair"   data-modal="research">    Research    </button>
+          <button class="modalLeft-title"        data-modal="production">  Production  </button>
+          <button class="modalLeft-title pair"   data-modal="resources">   Resources   </button>
+          <button class="modalLeft-title"        data-modal="politics">    Politics    </button>
+          <button class="modalLeft-title pair"   data-modal="diplomacy">   Diplomacy   </button>
+          <button class="modalLeft-title"        data-modal="security">    Security    </button>
+          <button class="modalLeft-title pair"   data-modal="underworld">  Underworld  </button>
+          <button class="modalLeft-title"        data-modal="expeditions"> Expeditions </button>
+      </div>
+
+      <div class="modalLeft-body">
+        <!-- Sidebar (optional – shown/hidden via JS) -->
+        <aside id="modalLeft-sidebar">
+          <ul id="modalLeft-cats"></ul>
+        </aside>
+
+        <!-- Main content area -->
+        <div id="modalLeft-content">
+          <!-- Dynamic panels injected here -->
+        </div>
+      </div>
+
+      <!-- Footer toggles (optional – shown/hidden via JS) -->
+      <div id="modalLeft-footer">
+        <!-- Buttons injected here -->
+      </div>
+    </section>
+
+    <!--
+      Main Menu (maybe link to a dedicated page instead)
+      1 - Character
+      2 - Faction (overview, brief)
+
+      3 - Nations
+      4 - Provinces
+      5 - Cities
+
+      6 - Research
+      7 - Production
+      8 - Resources
+      9 - Politics
+      10 - Diplomacy
+      11 - Security
+      12 - Underworld
+      13 - Expeditions
+      14 - Decisions
+
+      15 - Mods
+      16 - Settings
+      17 - Help
+
+      18 - Inbox
+      19 - News
+      20 - Store
+    -->
+    
+    <!--
+      MODALS ORGANIZATION
+        Each modal window is split in 4 parts:
+          1st part is categories in a small part of the window to the left,
+            with the categories toggle btns listed vertically - clicking fills the content to the right with the respective
+            info to each category when clicked;
+          2nd part is the content in the rest of the window - with a title on the top centre and then
+            the rest of the info with images,texts and btns according to my choices;
+          3rd part is a close btn on the top right;
+          4th part is the toggles right below the modal window (1 = infrastructure; 2 = human resources)
+    -->
+
+    <!-- 1 CHARACTER *JSON DONE* -->
+
+    <!-- 2 FACTION *JSON DONE* 
+      Categories:
+        Economy
+        Society
+        Diplomacy
+        Security
+      Content:
+        Economy
+          Taxes
+            Pizza Graphic (tax revenue categories) -> individual tolerance rate on hover
+            Comments: High evasion in upper brackets • Progressive but inefficient
+            Btn: Decisions Modal (Adjust Tax Policy, ...)
+
+          Employment
+            Bar Chart (vertical) by economy sector: icon + name + current highlighted bar + potencial dotted unfilled bar -> comment in right side (productivity, lack of workers, skills mismatch)
+            Pizza Graphic by population type and age -> recommendation on hover (youth unemployment critical, pension age too early, formation takes too long)
+            Btn: Decisions Modal (Employment Program, ...)
+
+          Inflation
+            Bar Chart (horizontal) with years or quarters (zoomable and navigatable)
+            Comments: Energy & food driven • Core stable for now
+            Btn: Decisions Modal Monetary (Measures, ...)
+            
+          Health
+            Comments: Long waiting lists • Aging population pressure
+            Btn: Decisions Modal (Health Reform, ...)
+
+          Education
+            Comments: PISA below average • Teacher shortage
+            Btn: Decisions Modal (Education Investment, ...)
+
+          Crime:
+            Comments: Organized crime in ports • Property stable
+            Btn: Decisions Modal (Crime Prevention Plan, ...)
+
+
+        Society
+          Culture
+            Comments: Strong identity • Tourism supports heritage
+            Btn: Decisions Modal (Cultural Promotion, ...)
+
+          Religion
+            Comments: Catholic decline • Secular rise
+            Btn: Decisions Modal (Religious Policy, ...)
+
+          Ethnicity
+            Comments: Homogeneous • Slow diversification
+            Btn: Decisions Modal (Integration Program, ...)
+
+          Ideology
+            Comments: Rising polarization • Populism growing
+            Btn: Decisions Modal (Social Cohesion, ...)
+
+          Politics
+            Comments: Low institutional trust • Fragmented
+            Btn: Decisions Modal (Political Reform, ...)
+
+        Diplomacy
+
+
+        Security
+          Environmental
+            Bar Meter (horizontal) with icons + names + bar meter with dynamic colour : polution, wildfires, coastal events, storms, earthquakes
+            Comments: Wildfires ↑ • Coastal erosion • Moderate air quality
+            Btn: Decisions Modal (Environmental Plan, ...)
+
+          Passive
+            Bar Meter (horizontal) with icons + names + bar meter with dynamic colour : epidemics, manifestations
+            Comments: Low epidemic risk • Occasional protests
+            Btn: Decisions Modal (Civil Protection, ...)
+
+          Active
+            Bar Meter (horizontal) with icons + names + bar meter with dynamic colour : epidemics, manifestations
+            Comments: Terrorism low • Organized crime & cyber ↑
+            Btn: Decisions Modal (Internal Security, Neighbourhood Patrol ...)
+
+          External
+            Bar Meter (horizontal) with icons + names + bar meter with dynamic colour : attacks, sabotage, espionage
+            Comments: Espionage & hybrid threats from major powers
+            Btn: Decisions Modal (Counter-Intelligence, Neighbourhood Patrol ...)
+    -->
+
+    <!-- 3 NATIONS -->
+    <!-- 4 PROVINCES -->
+    <!-- 5 CITIES -->
+
+    <!-- 6 RESEARCH *JSON DONE*
+      Features: tech tree, R&D budget allocation, breakthroughs, universities, patents, international collaboration.
+    -->
+
+    <!-- 7 PRODUCTION *JSON DONE* -->
+
+    <!-- 8 RESOURCES *JSON DONE* -->
+
+    <!-- 9 POLITICS *JSON DONE*
+      Categories:
+        Power Network
+        Decisions
+        Propaganda
+        Diplomacy
+        Security
+
+      Content:
+        Power Network (Subcategory)
+          Legislative (Items)
+          Executive
+          Judicial
+          Local (influence public opinion)
+          Key appointments (Army, Police, DA's Office, ...)
+
+        Decisions (Subcategory)
+          Laws
+          Decrees
+          Nominations
+          Resignations
+          Public Recruitment Exams
+
+        Propaganda (Subcategory)
+          For each section, there'll be 2 option btns: "for" & "against", each with a matching mini-menu with its own set of options.
+            Characters
+            Organizations/Companies/Associations/Parties
+            Nations
+            International Organizations
+            Ideologies/Religions/Ethnicities
+
+        Diplomacy (Subcategory)
+
+        Security (Subcategory)
+    -->
+    
+    <!-- 10 DIPLOMACY *JSON DONE* -->
+
+    <!-- 11 SECURITY *JSON DONE*
+      Categories:
+        Environment
+        Internal
+        External
+
+      Content:
+        Environment Security (category)
+          subcategories:
+            Preventive -> populate with items from below (if they apply) and with new ones
+            Corrective -> populate with items from below (if they apply) and with new ones
+          items:
+            Lifeguard
+            Firefigthers
+            Forest Rangers
+            Civil Protection
+            City Police
+
+        Internal Security (category)
+          subcategories:
+            Preventive -> populate with items from below (if they apply) and with new ones
+            Corrective -> populate with items from below (if they apply) and with new ones
+          items:
+            Police
+            Coastal Guard
+            Border Patrol
+            National Guard
+            Criminal Investigation Police
+            SWAT
+
+        External Security (category)
+          Land Army (subcategory) -> populate with items (military units)
+          Air Force (subcategory) -> populate with items (military units)
+          Navy (subcategory) -> populate with items (military units)
+          Intelligence Agencies (subcategory) -> populate with items (military units)
+    -->
+
+    <!-- 12 - UNDERWORLD *JSON DONE* -->
+
+    <!-- 13 - EXPEDITIONS *JSON DONE* -->
+
+    <!-- 14 - DECISIONS *JSON DONE* -->
+
+    <!-- 15 - MODS -->
+    <!-- 16 - SETTINGS -->
+    <!-- 17 - HELP -->
+
+    <!-- 18 - INBOX -->
+    <!-- 19 - NEWS -->
+    <!-- 20 - STORE -->
+
+  </body>
+</html>

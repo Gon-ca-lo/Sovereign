@@ -1,0 +1,268 @@
+{
+  "title": "Character Overview",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "traits",
+      "label": "Traits",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Personality Traits",
+            "items": [
+              "Charismatic",
+              "Ruthless",
+              "Diplomatic",
+              "Paranoid",
+              "Idealistic",
+              "Pragmatic",
+              "Impulsive",
+              "Patient",
+              "Vindictive",
+              "Compassionate"
+            ]
+          },
+          {
+            "title": "Physical & Mental Traits",
+            "items": [
+              "Athletic",
+              "Resilient",
+              "Quick-witted",
+              "Eagle-eyed",
+              "Iron-willed",
+              "Photographic memory",
+              "Night-blind",
+              "Chronic pain",
+              "Insomniac",
+              "Alcohol tolerance"
+            ]
+          },
+          {
+            "title": "Moral & Ethical Traits",
+            "items": [
+              "Honorable",
+              "Opportunistic",
+              "Loyal",
+              "Treacherous",
+              "Merciful",
+              "Cruel",
+              "Patriotic",
+              "Cosmopolitan",
+              "Religious",
+              "Atheist"
+            ]
+          },
+          {
+            "title": "Social & Behavioral Traits",
+            "items": [
+              "Extroverted",
+              "Introverted",
+              "Manipulative",
+              "Straightforward",
+              "Generous",
+              "Greedy",
+              "Workaholic",
+              "Hedonistic",
+              "Ascetic",
+              "Family-oriented"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Combat & Physical Skills",
+            "items": [
+              "Hand-to-hand combat",
+              "Firearms proficiency",
+              "Bladed weapons",
+              "Marksmanship",
+              "Stealth & infiltration",
+              "Survival training",
+              "Athletics & endurance",
+              "Explosives handling",
+              "Driving & piloting",
+              "Martial arts specialization"
+            ]
+          },
+          {
+            "title": "Intellectual & Technical Skills",
+            "items": [
+              "Strategic planning",
+              "Negotiation & diplomacy",
+              "Financial management",
+              "Cybersecurity",
+              "Cryptography",
+              "Engineering & mechanics",
+              "Medical knowledge",
+              "Law & jurisprudence",
+              "Linguistics",
+              "Hacking & digital forensics"
+            ]
+          },
+          {
+            "title": "Social & Influence Skills",
+            "items": [
+              "Public speaking",
+              "Interrogation",
+              "Seduction & charm",
+              "Intimidation",
+              "Propaganda & media manipulation",
+              "Espionage & tradecraft",
+              "Networking & connections",
+              "Leadership & command",
+              "Deception & bluffing",
+              "Emotional intelligence"
+            ]
+          },
+          {
+            "title": "Specialized / Rare Skills",
+            "items": [
+              "Archaeology & ancient languages",
+              "Astronomy & orbital mechanics",
+              "Marine biology",
+              "Extreme environment survival",
+              "Exotic animal handling",
+              "Art forgery detection",
+              "Wine & luxury goods appraisal",
+              "Ancient combat reconstruction",
+              "Psychological profiling",
+              "Occult & esoteric knowledge"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "personal-circle",
+      "label": "Personal Circle",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Family",
+            "items": [
+              "Spouse / Partner",
+              "Children",
+              "Parents",
+              "Siblings",
+              "Extended family (cousins, uncles)",
+              "In-laws",
+              "Illegitimate children"
+            ]
+          },
+          {
+            "title": "Close Friends & Allies",
+            "items": [
+              "Childhood friend",
+              "Trusted advisor",
+              "Business partner",
+              "Romantic interest",
+              "Military comrade",
+              "Academic colleague",
+              "Political ally"
+            ]
+          },
+          {
+            "title": "Personal Enemies",
+            "items": [
+              "Rival politician",
+              "Business competitor",
+              "Former ally (betrayed)",
+              "Family feud member",
+              "Criminal underworld figure",
+              "Foreign intelligence agent",
+              "Media figure / journalist"
+            ]
+          },
+          {
+            "title": "Romantic & Intimate",
+            "items": [
+              "Current lover",
+              "Ex-partner",
+              "Secret affair",
+              "Unrequited love",
+              "Arranged marriage prospect",
+              "Forbidden relationship",
+              "Widowed spouse"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "knowledge",
+      "label": "Knowledge",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Academic & Scientific Knowledge",
+            "items": [
+              "Economics & finance",
+              "Political science",
+              "History & geopolitics",
+              "Biology & medicine",
+              "Physics & engineering",
+              "Chemistry & materials science",
+              "Computer science & AI"
+            ]
+          },
+          {
+            "title": "Practical & Professional Knowledge",
+            "items": [
+              "Military tactics & strategy",
+              "Law & international treaties",
+              "Business & corporate espionage",
+              "Survival & fieldcraft",
+              "Diplomacy & negotiation",
+              "Propaganda & psychological operations",
+              "Underworld networks & contacts"
+            ]
+          },
+          {
+            "title": "Esoteric & Specialized Knowledge",
+            "items": [
+              "Ancient languages & scripts",
+              "Archaeology & lost civilizations",
+              "Occult & esoteric traditions",
+              "Cryptography & codes",
+              "Space sciences & orbital mechanics",
+              "Deep-sea & polar environments",
+              "Rare earth & strategic minerals"
+            ]
+          },
+          {
+            "title": "Faction & Personal Secrets",
+            "items": [
+              "Faction internal documents",
+              "Personal blackmail material",
+              "Hidden financial accounts",
+              "Illicit contacts list",
+              "Compromising photos / recordings",
+              "Family secrets",
+              "Political skeletons"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

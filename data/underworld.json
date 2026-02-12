@@ -1,0 +1,253 @@
+{
+  "title": "Underworld",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "organized-crime",
+      "label": "Organized Crime",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Traditional Syndicates",
+            "items": [
+              "Mafia-style families",
+              "Triads",
+              "Yakuza networks",
+              "Russian bratva groups",
+              "Latin American cartels",
+              "Balkan organized crime",
+              "West African syndicates"
+            ]
+          },
+          {
+            "title": "Drug Trafficking Networks",
+            "items": [
+              "Cocaine routes (Andes → Europe/US)",
+              "Heroin & opium corridors (Afghanistan → Europe)",
+              "Synthetic opioids (fentanyl precursors)",
+              "Methamphetamine labs & distribution",
+              "Cannabis cultivation & smuggling",
+              "Darknet drug marketplaces",
+              "Prescription drug diversion"
+            ]
+          },
+          {
+            "title": "Human Trafficking & Exploitation",
+            "items": [
+              "Sex trafficking rings",
+              "Forced labor networks",
+              "Child exploitation groups",
+              "Organ harvesting networks",
+              "Debt bondage operations",
+              "Migrant smuggling corridors",
+              "Begging & street crime rings"
+            ]
+          },
+          {
+            "title": "Cyber & Financial Crime",
+            "items": [
+              "Ransomware groups",
+              "Cryptocurrency laundering",
+              "Carding & phishing syndicates",
+              "Darknet marketplaces (non-drug)",
+              "Business email compromise rings",
+              "Pig butchering scams",
+              "Money mule networks"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shadow-economy",
+      "label": "Shadow Economy",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Illicit Trade & Smuggling",
+            "items": [
+              "Cigarette smuggling",
+              "Alcohol & spirits bootlegging",
+              "Counterfeit goods (luxury & consumer)",
+              "Wildlife trafficking (ivory, pangolin, rhino horn)",
+              "Cultural property looting & smuggling",
+              "Arms trafficking (small arms & light weapons)",
+              "Precious metals smuggling"
+            ]
+          },
+          {
+            "title": "Informal & Grey Markets",
+            "items": [
+              "Unregulated street vending",
+              "Cash-based informal labor",
+              "Hawala & informal remittances",
+              "Black market currency exchange",
+              "Smuggled fuel & diesel",
+              "Counterfeit pharmaceuticals",
+              "Pirated media & software"
+            ]
+          },
+          {
+            "title": "Tax Evasion & Money Laundering",
+            "items": [
+              "Shell companies & offshore vehicles",
+              "Trade-based money laundering",
+              "Real estate laundering",
+              "Casino & gambling laundering",
+              "Cryptocurrency mixing services",
+              "Art & luxury goods laundering",
+              "Hawala networks"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "corruption-networks",
+      "label": "Corruption Networks",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Public Sector Corruption",
+            "items": [
+              "Bribery in public procurement",
+              "Kickbacks in licensing & permits",
+              "Embezzlement of public funds",
+              "Nepotism in appointments",
+              "Extortion by officials",
+              "Vote buying & electoral fraud",
+              "Police corruption (protection rackets)"
+            ]
+          },
+          {
+            "title": "Private Sector Corruption",
+            "items": [
+              "Corporate bribery of officials",
+              "Collusion in bidding",
+              "Insider trading networks",
+              "Tax evasion schemes",
+              "Accounting fraud rings",
+              "Bribery in sports & entertainment",
+              "Counterfeit goods supply chains"
+            ]
+          },
+          {
+            "title": "Political Corruption",
+            "items": [
+              "Campaign finance violations",
+              "State capture by oligarchs",
+              "Influence peddling",
+              "Crony capitalism networks",
+              "Party funding scandals",
+              "Legislative vote buying",
+              "Judicial corruption"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "illicit-finance",
+      "label": "Illicit Finance",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Money Laundering Channels",
+            "items": [
+              "Trade-based laundering",
+              "Real estate investment",
+              "Luxury goods purchases",
+              "Casino & gambling flows",
+              "Cryptocurrency tumblers",
+              "Hawala & informal transfers",
+              "Shell company layering"
+            ]
+          },
+          {
+            "title": "Sanctions Evasion",
+            "items": [
+              "Oil smuggling routes",
+              "Dual-use goods diversion",
+              "Ship-to-ship transfers",
+              "Flagged vessels & flags of convenience",
+              "Front companies",
+              "Third-country intermediaries",
+              "Crypto-based evasion"
+            ]
+          },
+          {
+            "title": "Terrorist & Extremist Financing",
+            "items": [
+              "Charity front organizations",
+              "Extortion & kidnapping ransoms",
+              "Hawala networks",
+              "Crypto donations",
+              "Smuggling taxation",
+              "Diaspora fundraising",
+              "Illicit trade taxation"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "emerging-threats",
+      "label": "Emerging Threats",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Cyber Underworld",
+            "items": [
+              "Ransomware-as-a-service groups",
+              "Darknet hacking forums",
+              "Exploit marketplaces",
+              "Botnet rental services",
+              "Phishing & credential stuffing rings",
+              "DDoS-for-hire services",
+              "Cryptojacking networks"
+            ]
+          },
+          {
+            "title": "Synthetic Drugs & Precursors",
+            "items": [
+              "Fentanyl & analogues",
+              "Synthetic cannabinoids",
+              "Designer stimulants",
+              "NPS (new psychoactive substances)",
+              "Precursor chemical smuggling",
+              "Darknet chemical suppliers",
+              "Clandestine labs"
+            ]
+          },
+          {
+            "title": "Environmental Crime",
+            "items": [
+              "Illegal logging networks",
+              "Wildlife poaching & trafficking",
+              "Illegal fishing (IUU)",
+              "Waste dumping syndicates",
+              "Illegal mining (gold, diamonds)",
+              "Carbon credit fraud",
+              "Water theft & diversion"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}

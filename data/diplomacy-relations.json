@@ -1,0 +1,139 @@
+{
+  "title": "Diplomacy – Relations",
+  "showSidebar": true,
+  "categories": [
+    {
+      "id": "public-opinion",
+      "label": "Public Opinion (60%)",
+      "active": true,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Factors & Weights",
+            "items": [
+              "Culture → 20%",
+              "Ideology → 5%",
+              "Politics → 5%",
+              "Ethnicity → 1%",
+              "Religion → 10%",
+              "History/Events → 25%",
+              "Power/Prestige → 3%",
+              "Economy/Trade → 3%",
+              "Logistics/Transportation Routes → 1%",
+              "Geographical Proximity → 4%",
+              "Military Presence/Proximity → 6%",
+              "Relations with Other Nations → 1%",
+              "Choices in International Organizations → 1%",
+              "Unity/Order → 1%",
+              "Leaders → 4%",
+              "War/Expansion Nearby → 10%"
+            ]
+          },
+          {
+            "title": "Special Modifiers",
+            "items": [
+              "Racist regime → ethnicity weight increases significantly (public opinion)",
+              "Strong historical alliance → history/events weight ×1.5–2",
+              "Recent war → history/events weight ×2–3 (negative)",
+              "Cultural festival / exchange → culture weight +5–10%",
+              "Propaganda campaign success → ideology/politics weight +3–8%",
+              "Economic crisis in target nation → economy weight +10% (negative)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regime-stance",
+      "label": "Regime Stance (40%)",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Factors & Weights",
+            "items": [
+              "Culture → 1%",
+              "Ideology → 2%",
+              "Politics → 2%",
+              "Ethnicity → 1%",
+              "Religion → 1%",
+              "History/Events → 2%",
+              "Power/Prestige → 30%",
+              "Economy/Trade → 20%",
+              "Logistics/Transportation Routes → 6%",
+              "Geographical Proximity → 2%",
+              "Military Presence/Proximity → 5%",
+              "Relations with Other Nations → 4%",
+              "Choices in International Organizations → 4%",
+              "Unity/Order → 1%",
+              "Leaders → 4%",
+              "War/Expansion Nearby → 15%"
+            ]
+          },
+          {
+            "title": "Special Modifiers",
+            "items": [
+              "Racist regime → ethnicity weight increases significantly (regime stance)",
+              "Authoritarian regime → power + ideology weights increase",
+              "Democratic regime → public opinion already dominates (60%)",
+              "Trade-dependent regime → economy/routes weights ×1.5",
+              "Militarist regime → military presence/proximity + war/expansion weights ×1.5–2",
+              "Ideological crusade regime → ideology weight ×2–3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "final-relation",
+      "label": "Final Relation Calculation",
+      "active": false,
+      "content": {
+        "subcategories": [
+          {
+            "title": "Formula",
+            "items": [
+              "Public Opinion (60%) × Sum of weighted factors",
+              "+",
+              "Regime Stance (40%) × Sum of weighted factors",
+              "=",
+              "Final Relation Score (0 to 100)"
+            ]
+          },
+          {
+            "title": "Interpretation Ranges",
+            "items": [
+              "+90 to 100 → Strategic ally / deep partnership",
+              "80 to 89 → Strong ally / reliable partner",
+              "70 to 79 → Friendly / cooperative",
+              "60 to 69 → Neutral-positive / pragmatic relations",
+              "50 to 59 → Neutral-negative / cautious",
+              "35 to 49 → Tense / rival",
+              "20 to 34 → Hostile / adversary",
+              "0 to 19 → Enemy / open conflict risk"
+            ]
+          },
+          {
+            "title": "Dynamic Modifiers",
+            "items": [
+              "Regime type → adjusts 60/40 balance (more democratic → public opinion >60%)",
+              "Recent events → can shift weights temporarily (±5–20%)",
+              "Leader change → can reset or dramatically alter stance",
+              "War nearby → military presence & war/expansion weights double temporarily"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footerToggles": [
+    {
+      "label": "Infrastructure",
+      "active": true
+    },
+    {
+      "label": "Human Resources",
+      "active": false
+    }
+  ]
+}
